@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Bell, LayoutDashboard, LogOut, Plane, Settings } from "lucide-react";
+import { Bell, LayoutDashboard, LogOut, Plane, Settings, MapPin } from "lucide-react";
 import { logoutAction } from "@/src/features/access/actions";
 import { requireCurrentMember } from "@/src/lib/auth/current-member";
 
@@ -13,6 +13,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
         <nav aria-label="Navegação principal">
           <Link href="/dashboard"><LayoutDashboard aria-hidden="true" size={18} /><span>Visão geral</span></Link>
           <Link href="/trips"><Plane aria-hidden="true" size={18} /><span>Viagens</span></Link>
+          <Link href="/destinations"><MapPin aria-hidden="true" size={18} /><span>Próximos destinos</span></Link>
           <Link href="/alerts"><Bell aria-hidden="true" size={18} /><span>Alertas</span></Link>
           <Link href="/settings/profile"><Settings aria-hidden="true" size={18} /><span>Configurações</span></Link>
         </nav>
